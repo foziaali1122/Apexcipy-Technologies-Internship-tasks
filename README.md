@@ -26,6 +26,14 @@
 
 ---
 
+## 🔹 Task 4: Descriptive Statistics
+- Loaded dataset and explored data using Pandas  
+- Calculated key statistics: mean, median, min, max, standard deviation  
+- Identified missing values using `isnull().sum()`  
+
+---
+
+
 ##  Key Skills Demonstrated
 - Data Analysis
 - Data Visualization
